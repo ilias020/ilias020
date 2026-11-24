@@ -2,6 +2,8 @@
 
 Full-stack developer uit Amsterdam met een afgeronde **HBO AD Software Development**. Ik bouw backends met Node.js, Express en FastAPI en frontends met React (Native), Next.js en Angular. Daarnaast werk ik met lokale LLM's, RAG-pipelines, OCR en vectordatabases.
 
+Buiten het programmeren voetbal ik, speel ik padel en ga ik naar de sportschool. Ik lees graag en experimenteer in mijn vrije tijd met LLM's.
+
 Mijn interesse ligt bij **AI en cloud**.
 
 <p>
