@@ -7,7 +7,8 @@ Buiten het programmeren voetbal ik, speel ik padel en ga ik naar de sportschool.
 Mijn interesse ligt bij **AI en cloud**.
 
 <p>
-<a href="https://www.linkedin.com/in/ilias-merbout"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://ilias020.github.io"><img src="https://img.shields.io/badge/Portfolio-0F5B45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ilias-merbout"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:ilias.merbout2004@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
